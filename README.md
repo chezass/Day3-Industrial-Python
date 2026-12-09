@@ -48,4 +48,3 @@ mypy src/day3_pipeline
 - Население: https://ourworldindata.org/grapher/population.csv
 - ВВП на душу: https://ourworldindata.org/grapher/gdp-per-capita-worldbank.csv
 
-**Важно:** медиана по годам — учебное описание набора, а не оценка «мирового ВВП». Состав стран меняется по годам.
